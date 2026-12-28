@@ -1,6 +1,5 @@
 ---
 title: Can genuine moral laws exist without God? An analysis of Anscombe and Korsgaard
-layout: layout.njk
 tags:
   - philosophy
   - ethics

@@ -1,6 +1,5 @@
 ---
 title: What information is relevant to understanding one’s moral obligations?
-layout: layout.njk
 tags:
   - philosophy
   - ethics

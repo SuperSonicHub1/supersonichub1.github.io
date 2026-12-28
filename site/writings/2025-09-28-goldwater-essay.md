@@ -1,6 +1,5 @@
 ---
 title: Creating a Database Cataloging the Capabilities of Logical Theories
-layout: layout.njk
 tags:
   - programming languages
   - databases
