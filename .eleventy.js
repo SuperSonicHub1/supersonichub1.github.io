@@ -1,8 +1,8 @@
-const pluginRss = require("@11ty/eleventy-plugin-rss"),
-	eleventyAsciidoc = require("eleventy-plugin-asciidoc"),
-	syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight"),
-	markdownIt = require("markdown-it"),
-	markdownItFootnote = require("markdown-it-footnote")
+const pluginRss = require("@11ty/eleventy-plugin-rss")
+const eleventyAsciidoc = require("eleventy-plugin-asciidoc")
+const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight")
+const markdownIt = require("markdown-it")
+const markdownItFootnote = require("markdown-it-footnote")
 
 /**
  * @param {import("@11ty/eleventy/src/UserConfig")} eleventyConfig
@@ -35,7 +35,7 @@ module.exports = eleventyConfig => {
 	eleventyConfig.addPassthroughCopy(`${input}/media`)
 	eleventyConfig.addPassthroughCopy(`${input}/webring.json`)
 	eleventyConfig.addPassthroughCopy(`${input}/webring.js`)
-	
+
 	return {
 		passthroughFileCopy: true,
 		dir: {
