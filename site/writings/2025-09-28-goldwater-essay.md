@@ -2,6 +2,7 @@
 title: Creating a Database Cataloging the Capabilities of Logical Theories
 tags:
   - programming languages
+  - logic
   - databases
   - systems
   - proposal
