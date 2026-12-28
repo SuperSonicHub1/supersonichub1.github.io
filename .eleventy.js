@@ -1,19 +1,18 @@
-const pluginRss = require("@11ty/eleventy-plugin-rss")
-const eleventyAsciidoc = require("eleventy-plugin-asciidoc")
+const { rssPlugin } = require("@11ty/eleventy-plugin-rss")
+const eleventyAsciidoc = require("eleventy-plugin-asciidoc").default
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight")
 const markdownIt = require("markdown-it")
 const markdownItFootnote = require("markdown-it-footnote")
 
 /**
- * @param {import("@11ty/eleventy/src/UserConfig")} eleventyConfig
- * @returns {ReturnType<import("@11ty/eleventy/src/defaultConfig")>}
+ * @param {import("@11ty/eleventy/UserConfig").default} eleventyConfig
  */
-module.exports = eleventyConfig => {
+module.exports = async eleventyConfig => {
 	const input = 'site'
 	const output = "_output"
 
 
-	eleventyConfig.addPlugin(pluginRss)
+	eleventyConfig.addPlugin(rssPlugin)
 	eleventyConfig.addPlugin(eleventyAsciidoc, {
 		template_dir: `${__dirname}/asciidoc-templates`,
 	})

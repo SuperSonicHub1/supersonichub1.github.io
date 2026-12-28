@@ -3,7 +3,7 @@
 <ul>
 {%- for post in collections.writings | reverse %}
 	<li>
-		<a href="{{post.url | absoluteUrl(metadata.url)}}">{{ post.data.title }}</a>
+		<a href="{{ post.url }}">{{ post.data.title }}</a>
 		(posted {{ post.date }})
 	</li>
 {%- endfor %}
